@@ -1,0 +1,22 @@
+.slider {
+  width: 100%;
+  background-color: var(--color-text);
+}
+
+.slider .swiper {
+  width: 100%;
+  aspect-ratio: 2880 / 600; 
+  max-height: 400px;
+}
+
+.slider .swiper-slide {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.slider .swiper-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}

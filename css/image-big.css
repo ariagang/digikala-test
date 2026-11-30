@@ -1,0 +1,18 @@
+.image-big-center {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.image-big-center img {
+  width: 100%;
+  aspect-ratio: 644 / 258;
+  object-fit: cover;
+  border-radius: var(--radius);
+}
+
+@media (max-width: 768px) {
+  .image-big-center {
+    grid-template-columns: 1fr;
+  }
+}

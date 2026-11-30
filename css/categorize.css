@@ -1,0 +1,36 @@
+.categorize-center-top h2 {
+  margin-bottom: 20px;
+  font-size: 20px;
+  font-weight: normal;
+}
+
+.categorize-center-bottom {
+  display: grid;
+  grid-template-columns: repeat(9, 1fr);
+  gap: 20px 10px;
+}
+
+.categorize-item {
+  text-align: center;
+}
+.categorize-item img {
+  width: 100px;
+  height: 100px;
+  margin: 0 auto 10px;
+  object-fit: contain;
+}
+.categorize-item h3 {
+  font-size: 12px;
+  font-weight: normal;
+}
+
+@media (max-width: 992px) {
+  .categorize-center-bottom {
+    grid-template-columns: repeat(5, 1fr);
+  }
+}
+@media (max-width: 576px) {
+  .categorize-center-bottom {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

@@ -1,0 +1,110 @@
+.amazing-center {
+  padding: 20px;
+  border-radius: var(--radius);
+  background-color: var(--color-primary);
+}
+.amazing-center .swiper {
+  width: 100%;
+}
+
+.amazing-center--promo {
+  padding-right: 0;
+}
+
+.amazing-center--cream {
+  background-color: #fcf3eb;
+}
+.amazing-center--green {
+  background-color: #6fba2a;
+}
+.amazing-center--green .amazing-promo {
+  background-color: #6fba2a;
+}
+
+.amazing-center .swiper-slide {
+  display: flex;
+  background: #fff;
+  overflow: hidden;
+}
+.amazing-center .swiper-slide--promo + .swiper-slide,
+.amazing-center .swiper-wrapper > .swiper-slide:first-child:not(.swiper-slide--promo) {
+  border-radius: 0 8px 8px 0;
+}
+.amazing-center .swiper-wrapper > .swiper-slide:last-child {
+  border-radius: 8px 0 0 8px;
+}
+.amazing-center .swiper-slide--promo {
+  background: transparent;
+}
+
+.amazing-promo {
+  width: 100%;
+  min-height: 280px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  background-color: var(--color-primary);
+}
+.amazing-promo-icon {
+  width: 64px;
+  height: 64px;
+}
+.amazing-promo-title {
+  width: 126px;
+  height: 28px;
+  object-fit: contain;
+}
+
+.amazing-clock {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  direction: ltr;
+}
+.amazing-clock .time {
+  padding: 5px;
+  border-radius: 4px;
+  background-color: whitesmoke;
+  font-family: var(--font-family-number);
+  font-size: 12px;
+  font-weight: bold;
+}
+.amazing-clock .colon {
+  color: whitesmoke;
+}
+
+.amazing-promo-button {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 10px 15px;
+  border-radius: 8px;
+  background-color: #f2f3f5;
+  color: grey;
+  font-size: 12px;
+}
+.amazing-promo-button img {
+  width: 16px;
+  height: 16px;
+}
+
+.amazing-center-top {
+  margin-bottom: 30px;
+  padding-right: 0;
+}
+.amazing-center-top h2 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 20px;
+  font-size: 20px;
+  font-weight: normal;
+}
+.amazing-center-top-address {
+  padding: 10px 20px;
+  border-radius: 8px;
+  background-color: #fbe7d5;
+  font-size: 14px;
+}

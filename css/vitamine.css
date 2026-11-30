@@ -1,0 +1,40 @@
+.vitamine-center {
+  padding: 20px;
+  border: 1px solid lightgrey;
+  border-radius: var(--radius);
+}
+
+.vitamine-center-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 10px;
+}
+.vitamine-center-top-right h3 {
+  margin-bottom: 10px;
+  font-weight: normal;
+}
+.vitamine-center-top-right p {
+  font-size: 12px;
+}
+
+.vitamine-center-top-left a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  padding: 10px 15px;
+  border-radius: 8px;
+  background-color: var(--color-bg-soft);
+  color: var(--color-text);
+  font-size: 12px;
+}
+.vitamine-center-top-left a svg {
+  width: 20px;
+  height: 20px;
+  fill: #424750;
+}
+
+.vitamine-center-bottom .swiper {
+  width: 100%;
+}
